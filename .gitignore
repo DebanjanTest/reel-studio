@@ -1,0 +1,37 @@
+# Secrets & API credentials (NEVER commit)
+.env
+*.env
+!*.env.example
+tools/.env
+tools/client_secret*.json
+tools/youtube_token*.json
+*.pem
+*.key
+
+# Cloned / optional sub-tools
+tools/open-higgsfield/
+
+# Local rendered outputs & working projects
+export/*
+!export/.gitkeep
+projects/*
+!projects/.gitkeep
+raw-videos/*
+!raw-videos/.gitkeep
+
+# Third-party reference media (copyrighted — keep local only)
+style-reference/*
+!style-reference/.gitkeep
+
+# Local doc backups
+styles/_backup/
+
+# Runtime / build / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.hyperframes/
+*.tmp.mp4
+.DS_Store
+Thumbs.db
